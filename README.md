@@ -144,7 +144,7 @@ cp backend/.env.example backend/.env
 | `GEMINI_API_KEY`                 | Google Gemini API key                     |
 | `GOOGLE_API_KEY`                 | Google Places API key                     |
 | `GOOGLE_APPLICATION_CREDENTIALS` | Path to Google Cloud service account JSON |
-| `SENDGRID_API_KEY`               | SendGrid API key                          |
+| `EMAIL_APP_PASSWORD`             | Gmail app password for trip share emails  |
 | `SENDER_EMAIL`                   | From address for trip share emails        |
 
 ### 4. Run development servers
