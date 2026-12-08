@@ -15,9 +15,6 @@ export const transcribeAudio = async (req: Request, res: Response) => {
              return;
         }
 
-        // Optional: Implement chunk tracking if needed
-        console.log(`Processing chunk ${currentChunk + 1} of ${totalChunks}`);
-
         const audioBuffer = Buffer.from(audio, 'base64');
 
         const [response] = await client.recognize({
